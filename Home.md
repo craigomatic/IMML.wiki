@@ -1,1 +1,42 @@
-Welcome to the IMML wiki!
+## Getting Started
+At its simplest form, the IMML library is used to read an IMML file into an object representation, like this:
+
+    var immlSerialiser = new ImmlSerialiser();
+    var document = immlSerialiser.Read<ImmlDocument>(stream);
+
+    foreach (var element in document.Elements)
+    {
+        //do something with the element
+    }
+
+It can also be used in the other direction, to write an object model to a string/stream:
+
+    var immlDocument = new ImmlDocument();
+    var model = new Model();
+    var primitive = new Primitive();
+    var camera = new Camera();
+
+    primitive.Add(camera);
+    model.Add(primitive);
+    immlDocument.Add(model);
+
+    using (var fs = new FileStream(@"C:\my.imml", FileMode.Create))
+    {
+        var immlSerialiser = new ImmlSerialiser();
+        immlSerialiser.Write(immlDocument, fs);
+    }
+
+*Note: Writing functionality is currently disabled in the Silverlight and Windows Phone libraries until a solution for the missing XmlSchema functionality is found.*
+
+## Reference Implementation
+A reference implementation of IMML exists within the VastPark framework. While the IMML project has only recently been put somewhere more visible (it's always been open source), VastPark has been making use of IMML as the world description since it was authored in 2007! 
+
+The Player application is freely available for download and will happily render IMML from a file available either locally or via an HTTP URI. The sample client available within the VastPark public repository can also be used for this purpose.
+
+*Note that at the time of writing, the VastPark implementation is using a derivative library of that on GitHub*. The library on GitHub supercedes that used within VastPark and will replace it in due time.
+
+## Applications using IMML
+The list of applications is currently quite small, please let us know if you're using IMML in your project and we'll list it here also.
+
+* [VastPark](http://vastpark.org)
+* [ImmlPad](http://immlpad.codeplex.com)

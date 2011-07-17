@@ -40,3 +40,4 @@ The list of applications is currently quite small, please let us know if you're 
 
 * [VastPark](http://vastpark.org)
 * [ImmlPad](http://immlpad.codeplex.com)
+* [MaxIMML](http://www.vastpark.org/projects/vp/wiki/MaxIMML)

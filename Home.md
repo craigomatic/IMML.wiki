@@ -38,6 +38,7 @@ The Player application is freely available for download and will happily render 
 ## Applications using IMML
 The list of applications is currently quite small, please let us know if you're using IMML in your project and we'll list it here also.
 
-* [VastPark](http://vastpark.org)
+* [VastPark Framework](http://vastpark.org)
 * [ImmlPad](http://immlpad.codeplex.com)
 * [MaxIMML](http://www.vastpark.org/projects/vp/wiki/MaxIMML)
+* [ColladaToImml](http://www.vastpark.org/projects/vp/wiki/ColladaToIMML)

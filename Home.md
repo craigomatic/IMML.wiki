@@ -42,3 +42,34 @@ The list of applications is currently quite small, please let us know if you're 
 * [ImmlPad](http://immlpad.codeplex.com)
 * [MaxIMML](http://www.vastpark.org/projects/vp/wiki/MaxIMML)
 * [ColladaToImml](http://www.vastpark.org/projects/vp/wiki/ColladaToIMML)
+
+## Screenshots of IMML being rendered
+Here are some screenshots of environments that have been described using IMML.
+
+![The atrium, Sponza Palace](http://farm6.static.flickr.com/5154/5882680813_4aa9ce850a_z_d.jpg)
+
+_The atrium, Sponza Palace_
+
+![Fire training demo](http://farm4.static.flickr.com/3605/5809010826_acc1a36330_z_d.jpg)
+
+_Fire training demonstration_
+
+![Architecture, interior visualisation](http://farm6.static.flickr.com/5308/5692497761_f485f8a267_z_d.jpg)
+
+_Architecture, interior visualisation_
+
+![Architecture, exterior visualisation](http://farm6.static.flickr.com/5063/5693067090_ed0d8ebf58_z_d.jpg)
+
+_Architecture, exterior visualisation_
+
+![Flight simulators](http://farm5.static.flickr.com/4091/5057670657_12a9ce2b21_z_d.jpg)
+
+_Flight simulators_
+
+![Urban simulations](http://farm5.static.flickr.com/4042/4583544096_70363fbd3c_z_d.jpg)
+
+_Urban simulations_
+
+![Machinima](http://farm4.static.flickr.com/3183/2935751069_3e351ee446_z_d.jpg?zz=1)
+
+_Machinima_

@@ -1,5 +1,5 @@
 ## Downloads
-IMML is currently available in binary form for .NET 3.5 and .NET 4.0 on NuGet: http://nuget.org/List/Packages/IMML
+IMML is available in binary form for .NET 3.5, NET 4.0, Windows Phone and WinRT on NuGet: http://nuget.org/List/Packages/IMML
 
 ## Getting Started
 At its simplest form, the IMML library is used to read an IMML file into an object representation, like this:

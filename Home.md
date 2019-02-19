@@ -1,6 +1,8 @@
 ## Downloads
 IMML is available in binary form for .NET 3.5, NET 4.0, Windows Phone and WinRT on NuGet: http://nuget.org/List/Packages/IMML
 
+*Note: The codebase has recently been upgraded to .NET Standard 2.0, NuGet package is pending update*
+
 ## Getting Started
 At its simplest form, the IMML library is used to read an IMML file into an object representation, like this:
 
@@ -29,22 +31,10 @@ It can also be used in the other direction, to write an object model to a string
         immlSerialiser.Write(immlDocument, fs);
     }
 
-*Note: Writing functionality is currently disabled in the Silverlight and Windows Phone libraries until a solution for the missing XmlSchema functionality is found.*
+## History
+The original implementation of IMML existed within the VastPark platform which ceased being actively developed circa 2012 - VastPark had been making use of IMML as the world description since it was authored in 2007! 
 
-## Reference Implementation
-A reference implementation of IMML exists within the VastPark framework. While the IMML project has only recently been put somewhere more visible (it's always been open source), VastPark has been making use of IMML as the world description since it was authored in 2007! 
-
-The Player application is freely available for download and will happily render IMML from a file available either locally or via an HTTP URI. The sample client available within the VastPark public repository can also be used for this purpose.
-
-*Note that at the time of writing, the VastPark implementation is using a derivative library of that on GitHub*. The library on GitHub supercedes that used within VastPark and will replace it in due time.
-
-## Applications using IMML
-The list of applications is currently quite small, please let us know if you're using IMML in your project and we'll list it here also.
-
-* [VastPark Framework](http://vastpark.org)
-* [ImmlPad](http://immlpad.codeplex.com)
-* [MaxIMML](http://www.vastpark.org/projects/vp/wiki/MaxIMML)
-* [ColladaToImml](http://www.vastpark.org/projects/vp/wiki/ColladaToIMML)
+A related project [ImmlPad](http://immlpad.codeplex.com) is a lightweight editor that made scene design simple.
 
 ## Screenshots of IMML being rendered
 Here are some screenshots of environments that have been described using IMML.

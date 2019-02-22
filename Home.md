@@ -6,6 +6,7 @@ IMML is available in binary form for .NET 3.5, NET 4.0, Windows Phone and WinRT 
 ## Getting Started
 At its simplest form, the IMML library is used to read an IMML file into an object representation, like this:
 
+```csharp
     var immlSerialiser = new ImmlSerialiser();
     var document = immlSerialiser.Read<ImmlDocument>(stream);
 
@@ -13,9 +14,11 @@ At its simplest form, the IMML library is used to read an IMML file into an obje
     {
         //do something with the element
     }
+```
 
 It can also be used in the other direction, to write an object model to a string/stream:
 
+```csharp
     var immlDocument = new ImmlDocument();
     var model = new Model();
     var primitive = new Primitive();
@@ -30,6 +33,7 @@ It can also be used in the other direction, to write an object model to a string
         var immlSerialiser = new ImmlSerialiser();
         immlSerialiser.Write(immlDocument, fs);
     }
+```
 
 ## History
 The original implementation of IMML existed within the VastPark platform which ceased being actively developed circa 2012 - VastPark had been making use of IMML as the world description since it was authored in 2007! 

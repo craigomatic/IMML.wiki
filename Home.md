@@ -35,6 +35,16 @@ It can also be used in the other direction, to write an object model to a string
     }
 ```
 
+Custom [IElementFactory](https://github.com/craigomatic/IMML/tree/master/src/Imml/IElementFactory.cs) implementations may be provided to the ImmlSerialiser which alter the objects that are instantiated for each element. 
+
+This allows objects to be created as they are read from the document and resources in your engine to be allocated as soon as that element is known.
+
+```csharp
+    var customElementFactory = new CustomElementFactory(); //implementation of IElementFactory
+    var immlSerialiser = new ImmlSerialiser(customElementFactory);
+    var immlDocument = immlSerialiser.Read<ImmlDocument>(stream);
+```
+
 ## History
 The original implementation of IMML existed within the VastPark platform which ceased being actively developed circa 2012 - VastPark had been making use of IMML as the world description since it was authored in 2007! 
 
